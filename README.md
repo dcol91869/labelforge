@@ -8,7 +8,7 @@ around label quality: overlap routing, hidden gold checks, inter-annotator agree
 statistically principled annotator pausing, Dawid–Skene consensus and active learning, with
 exports straight into training formats.
 
-[![CI](https://github.com/OWNER/labelforge/actions/workflows/ci.yml/badge.svg)](../../actions)
+[![CI](https://github.com/dcol91869/labelforge/actions/workflows/ci.yml/badge.svg)](../../actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![licence](https://img.shields.io/badge/licence-Apache--2.0-green)
 
 ## Features
