@@ -1,5 +1,7 @@
 # LabelForge
 
+![LabelForge: quality-first data annotation for machine learning](docs/assets/labelforge-banner.png)
+
 **Quality-first data annotation for machine learning.**
 
 Most labelling tools are good at drawing boxes and bad at the hard part: knowing whether
