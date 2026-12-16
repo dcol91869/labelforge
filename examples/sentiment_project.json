@@ -1,0 +1,12 @@
+{
+  "name": "Product review sentiment",
+  "task_type": "classification",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "instructions": "Label the overall sentiment of the review toward the product. Sarcasm counts as its intended meaning.",
+  "overlap": 3,
+  "gold_rate": 0.1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Street scenes",
+  "task_type": "bbox",
+  "labels": [
+    "car",
+    "pedestrian",
+    "cyclist"
+  ],
+  "overlap": 2,
+  "gold_rate": 0.0
+}

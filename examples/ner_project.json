@@ -1,0 +1,13 @@
+{
+  "name": "Contract entities",
+  "task_type": "ner",
+  "labels": [
+    "PARTY",
+    "DATE",
+    "MONEY",
+    "JURISDICTION"
+  ],
+  "instructions": "Mark parties, dates, monetary amounts and governing-law jurisdictions.",
+  "overlap": 2,
+  "gold_rate": 0.0
+}
